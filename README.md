@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Ahmed Bentajer
 - 👀 I’m a computer science professor at ENSA Safi
 - 🌱 I’m currently teaching SQL, JEE, Networking, Java/Java OO
-- 📫 Reach me : a.bentajer@gmail.com
+- 📫 Reach me : https://www.bentajer.com
 
 <!---
 abentajer/abentajer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
